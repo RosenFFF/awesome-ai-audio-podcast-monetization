@@ -1,0 +1,20 @@
+{
+  "last_scan_at": "2026-12-29T10:52:45Z",
+  "reserved_slots": [
+    {
+      "slot_id": "AUD-01",
+      "category": "ebook-to-audiobook-tools",
+      "topic": "长篇小说自动识别说话人性别情绪并自动混入环境音效的开源导演管线",
+      "status": "待补充",
+      "notes": "追踪广播剧级全自动配音合成项目"
+    },
+    {
+      "slot_id": "AUD-02",
+      "category": "audiobook-voiceover-monetization",
+      "topic": "主流平台（Audible/Spotify/喜马拉雅/YouTube）AI 合成语音变现政策对照表",
+      "status": "待补充",
+      "notes": "持续跟踪各平台分成门槛与合规要求"
+    }
+  ],
+  "auto_discovered": []
+}
